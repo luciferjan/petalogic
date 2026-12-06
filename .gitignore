@@ -1,5 +1,23 @@
-node_modules
-dist
-previews
+
+# Dependencies
+node_modules/
+
+# Build and generated files
+dist/
+previews/
+
+# Logs
 *.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
 .DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.vscode/
+.idea/
