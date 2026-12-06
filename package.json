@@ -1,0 +1,38 @@
+{
+  "name": "petalogic",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PETALOGIC — Where Mathematics Meets Nature. A generative botanical art platform.",
+  "author": "Alankar Janawalekar",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "preview:png": "tsx scripts/preview.ts"
+  },
+  "dependencies": {
+    "gifenc": "^1.0.3",
+    "lucide-react": "^1.88.0",
+    "p5": "^1.11.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.11",
+    "@types/p5": "^1.7.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "canvas": "^3.2.3",
+    "jsdom": "^31.0.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
